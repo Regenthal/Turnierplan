@@ -1,7 +1,12 @@
-TURNIERSTUDIO V8.3.1 | Regenthal
+TURNIERSTUDIO V8.3.2 | Regenthal
 ================================
 Zwei Programme: Leitung und Spielbetrieb
 Deutsch / Português (BR) / Français / English (GB)
+
+NEU IN V8.3.2 – ERGEBNISFORMAT
+- Satzfelder klar getrennt, Spirit-Beschriftungen kleiner. Badminton bis 3, Volleyball bis 5 Sätze, feste Sätze oder Gewinnsätze.
+- Optionaler Halbzeitstand bei Minuten/Punkten; nur Endergebnis zählt. Beispiel 31 (15) : (11) 31. Ohne Halbzeitwerte keine Klammern.
+- Beide Apps und LAN-Server gemeinsam aktualisieren.
 
 NEU IN V8.3 – PLANUNG, MEHRERE TAGE, SPIRIT UND AIRDROP
 - Planung in logischer Reihenfolge; Gruppen/Qualifikation direkt konfigurierbar.

@@ -1,4 +1,4 @@
-TURNIERSTUDIO V8.3.1 – PRÜFBERICHT
+TURNIERSTUDIO V8.3.2 – PRÜFBERICHT
 Automatisierte Tests (kein physischer iPad-/AirDrop-Test)
 • 22 Turniermodi/Szenarien mit stabiler Spielnummer und Prognose; 39 adaptive V8.1-Szenarien (Erweiterungen, ungerade Zahlen, alte Ergebnisse); 18 kompakte Endrunden (9–26 Mannschaften, alle beteiligten Teams).
 • Qualifikationsbeispiel 24 Teams, 6 Gruppen: 15+9 Teams korrekt auf Hauptrundengruppen verteilt.
@@ -10,3 +10,4 @@ Automatisierte Tests (kein physischer iPad-/AirDrop-Test)
 • Prognosen heuristisch, nicht mathematisch garantiert. Phasen sequenziell. 
 
 • V8.3.1: gemeinsame Beispielauswahl in Planung und Mannschaften, beide Vorlagen, Abbrechen und vier Sprachfassungen geprüft.
+• V8.3.2: Satzfelder und Spirit-Beschriftung in beiden Rollen und vier Sprachen; feste Sätze 1–5, Best of 3/5, unzulässige Sätze abgelehnt; Badminton-Auswahl bis drei; Halbzeit leer/0/ausgefüllt/ungültig, Tabelle, Spielplan, CSV, Paketkodierung, Beleg und Konflikt; LAN-HTTP-Validierung und Sichtbarkeit geprüft. Kein realer Tablet-Layout- oder Drucktest.
