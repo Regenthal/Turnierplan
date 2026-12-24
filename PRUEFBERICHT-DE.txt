@@ -1,21 +1,12 @@
-TURNIERSTUDIO V8.2 – Prüfbericht
+TURNIERSTUDIO V8.3.1 – PRÜFBERICHT
+Automatisierte Tests (kein physischer iPad-/AirDrop-Test)
+• 22 Turniermodi/Szenarien mit stabiler Spielnummer und Prognose; 39 adaptive V8.1-Szenarien (Erweiterungen, ungerade Zahlen, alte Ergebnisse); 18 kompakte Endrunden (9–26 Mannschaften, alle beteiligten Teams).
+• Qualifikationsbeispiel 24 Teams, 6 Gruppen: 15+9 Teams korrekt auf Hauptrundengruppen verteilt.
+• Importiertes 23-Team-Testturnier: Wunschdauer 25 Minuten, Alternative 2+2 Hauptrundengruppen, 120 Spiele; Prognose passt im geprüften Zeitrahmen. Test der Phaseneinrichtung und der Freigabe.
+• Dreitägiges Schulbeispiel, 22 Teams, 4 Felder, 3 Tage: Testprognose 103 Spiele, Sonntag 15:30 inkl. Siegerehrung, 3 simulierte Ergebnisverläufe erfolgreich.
+• Spirit: Sportvorgaben (5/4 Kriterien), individuelle Auswahl, korrekte Höchstpunktzahl, Validierung, QR-Kodierung, Annahme bzw. Ablehnung am LAN-Server, Anzeige der aktiven Kriterien getestet.
+• Rollen und Sichtbarkeit, alte Einladung und Backup, stabile Nummern, Ergebnis-Konflikte, Bestätigungen und Sperren im JS-VM- und lokalen HTTP-Test geprüft.
+• Dateifreigabe: Web-Share-API und JSON-Fallback in simuliertem Browser getestet, nicht echter AirDrop-Transfer. Auf echten Schulgeräten sind Safari-/Home-Screen- und Dateifreigabe-Tests weiterhin erforderlich.
+• Prognosen heuristisch, nicht mathematisch garantiert. Phasen sequenziell. 
 
-Erfolgreich ausgeführt:
-• 22 Turnierkonstellationen (11 und 12 Teams; Liga, Schweizer, K.-o., Gruppen,
-  Hauptrunden, eigene Modi): eindeutige fortlaufende Nummern, unveränderte
-  Nummern bei weiteren Phasen, korrekte Vorschau-Verweise, keine Mutation der
-  Originaldaten durch Prognosen.
-• Änderung der Spielzeiten/Felder durch den Scheduler, Migration älterer
-  JSON-Spielstände und fortlaufender Nummernzähler.
-• JavaScript-VM: Spielplan, Vorschau, Verweisdialog, Druck-HTML,
-  Ergebniseingabe, automatische Hallenansage, Erhalt manueller Änderungen,
-  vier Sprachen, bereichsbeschränkter Schiedsrichterzugang und alte Einladung.
-• Regression: bisherige 39 adaptive Szenarien; 15 QR-Ergebnisse inkl. Duplikat-
-  Schutz, Bestätigung und Backup/Restore; V8-Backup-Migration; LAN-API mit
-  Spielnummern, Freigaben, Meldungen, Bestätigungen und Rollenrechten.
-• Technischer LAN-Test lokal mit Python-Server erfolgreich.
-
-Einschränkung: Die Chromium-Installation der aktuellen Prüfumgebung war
-nicht lauffähig. Daher wurde das erzeugte Druck-HTML geprüft, aber keine
-neue visuelle PDF-/Safari-/iPad-Prüfung durchgeführt. Bitte vor dem nächsten
-Turnier einen kurzen Test auf den real eingesetzten Geräten durchführen.
+• V8.3.1: gemeinsame Beispielauswahl in Planung und Mannschaften, beide Vorlagen, Abbrechen und vier Sprachfassungen geprüft.

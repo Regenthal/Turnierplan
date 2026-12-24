@@ -1,7 +1,16 @@
-TURNIERSTUDIO V8.2 | Regenthal
+TURNIERSTUDIO V8.3.1 | Regenthal
 ================================
 Zwei Programme: Leitung und Spielbetrieb
 Deutsch / Português (BR) / Français / English (GB)
+
+NEU IN V8.3 – PLANUNG, MEHRERE TAGE, SPIRIT UND AIRDROP
+- Planung in logischer Reihenfolge; Gruppen/Qualifikation direkt konfigurierbar.
+- Unter „Schulbeispiel laden“ wahlweise ein eintägiges oder dreitägiges Beispiel.
+- Sportabhängige, frei auswählbare Spirit-Kriterien vor Erstellung des Plans.
+- AirDrop/Teilen für Zugänge, Meldungen und Bestätigungssammlungen. JSON-Fallback.
+- GitHub, lokaler WLAN-Server und Offline-Dateiübertragung weiterhin verfügbar.
+- Details und Hinweise in Ergaenzung-V8.3.txt. Alte Anleitung weiterhin gültig,
+  soweit das Update die dort beschriebene Bedienung nicht ändert.
 
 NEU IN V8.2 – SPIELNUMMERN UND HALLENANSAGEN
 - Fortlaufende Spielnummern in Spielplan, Ergebniseingabe, Spielbetrieb,
